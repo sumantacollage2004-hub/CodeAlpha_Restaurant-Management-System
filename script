@@ -1,0 +1,1 @@
+mkdir -p /mnt/user-data/outputs/restaurant-system/{css,js} /mnt/user-data/outputs/jobboard-system/{css,js}

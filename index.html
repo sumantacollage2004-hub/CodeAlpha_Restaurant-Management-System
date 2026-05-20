@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Maison — Restaurant POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-icon">LM</div>
+    <div>
+      <div class="brand-name">La Maison</div>
+      <div class="brand-sub">Restaurant POS</div>
+    </div>
+  </div>
+  <nav class="sidebar-nav">
+    <button class="nav-btn active" data-tab="dashboard">
+      <span class="nav-icon">⊞</span> Dashboard
+    </button>
+    <button class="nav-btn" data-tab="tables">
+      <span class="nav-icon">⬡</span> Tables
+    </button>
+    <button class="nav-btn" data-tab="orders">
+      <span class="nav-icon">📋</span> Orders
+    </button>
+    <button class="nav-btn" data-tab="reservations">
+      <span class="nav-icon">📅</span> Reservations
+    </button>
+    <button class="nav-btn" data-tab="inventory">
+      <span class="nav-icon">📦</span> Inventory
+    </button>
+    <button class="nav-btn" data-tab="menu">
+      <span class="nav-icon">🍽</span> Menu Admin
+    </button>
+    <button class="nav-btn" data-tab="reports">
+      <span class="nav-icon">📊</span> Reports
+    </button>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="sf-name">Admin</div>
+    <div class="sf-role">Manager Access</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main-wrap">
+  <header class="topbar">
+    <h1 class="topbar-title" id="page-title">Dashboard</h1>
+    <div class="topbar-date" id="topbar-date"></div>
+  </header>
+
+  <div class="content" id="content">
+    <!-- Rendered by JS -->
+  </div>
+</main>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
